@@ -1,0 +1,22 @@
+{
+  "name": "oficina-inscricoes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Laboratório de inscrições do curso Prompt na prática",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=2",
+    "build": "node scripts/publicar.mjs",
+    "mcp": "node src/mcp/servidor.mjs",
+    "prova:mcp": "node scripts/conferir-mcp.mjs",
+    "prova:web": "node scripts/conferir-site.mjs",
+    "aceite:v3": "node desafios/prazo-v3.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}

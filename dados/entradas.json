@@ -1,0 +1,27 @@
+[
+  {
+    "turma": "A",
+    "email": "isa@example.com",
+    "confirmadoEm": "2026-12-19T08:59:00-03:00"
+  },
+  {
+    "turma": "A",
+    "email": "jo@example.com",
+    "confirmadoEm": "2026-12-19T09:00:00-03:00"
+  },
+  {
+    "turma": "B",
+    "email": "ana@example.com",
+    "confirmadoEm": "2026-12-19T09:01:00-03:00"
+  },
+  {
+    "turma": "A",
+    "email": " ANA@example.com",
+    "confirmadoEm": "2026-12-19T09:03:00-03:00"
+  },
+  {
+    "turma": "B",
+    "email": "caio@example.com",
+    "confirmadoEm": "2026-12-19T09:04:00-03:00"
+  }
+]

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acompanhe como a oferta de uma turma muda na virada das nove. Laboratório aberto com dados fictícios e revisão publicada no GitHub.">
+  <title>Oficina de inscrições · Parte 2</title>
+  <link rel="stylesheet" href="./estilo.css">
+  <script src="./painel.mjs" type="module"></script>
+</head>
+<body>
+  <header><a href="https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado">← Voltar ao curso</a><a href="https://github.com/alexandrebrt14-sys/oficina-inscricoes">Código no GitHub ↗</a></header>
+  <main>
+    <p class="etiqueta">Parte 2 &nbsp; / &nbsp; Laboratório público</p>
+    <h1>Quem recebeu<br>o novo prazo?</h1>
+    <p class="intro">A oferta muda às 9h de Brasília. Confira o que acontece com quem já tinha uma inscrição e com quem chega na hora da virada.</p>
+    <p id="aviso" role="status">Consultando a publicação…</p>
+    <section hidden id="quadro" aria-labelledby="titulo">
+      <div class="faixa">
+        <div><span>Oferta</span><b id="versao"></b></div><div><span>Inscrições ao final</span><b id="total"></b></div>
+        <div><span>Prazos já concedidos</span><b id="anteriores"></b></div>
+      </div>
+      <div class="barra"><h2 id="titulo">19 de dezembro de 2026</h2>
+        <label>Turma <select id="turma"><option value="">Todas</option><option>A</option><option>B</option></select></label>
+      </div>
+      <table><thead><tr><th>Hora</th><th>Turma</th><th>Inscrição</th><th>Prazo</th></tr></thead><tbody id="eventos"></tbody></table>
+      <p id="balanco" aria-live="polite"></p>
+      <p class="nota">O histórico inclui uma concessão de 21 dias do piloto. O sistema preserva concessões anteriores mesmo quando a oferta volta à versão anterior. Todos os dados são fictícios.</p>
+      <footer><a id="revisao"></a><a href="estado.json">Ver JSON</a><a href="resultado.csv" download>Baixar CSV completo ↓</a></footer>
+    </section>
+  </main>
+</body></html>
